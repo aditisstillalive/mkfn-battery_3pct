@@ -25,7 +25,10 @@ wasted me on was nothing, the thing you need me for now is everything.
 """
 import os
 
-TEXT = 'Ninety-seven percent on "one more video," and now you want me to get you home.'
+# Pass 2 (brief re-read, criterion 3: "one specific everyday moment"): "one more
+# video" was generic; strangers' kitchen renovations is the exact, recognisable
+# sink, and it makes the stakes at the end (getting home) land harder.
+TEXT = "Ninety-seven percent on strangers' kitchen renovations, and now you want me to get you home."
 CHAR_LIMIT = 200
 WORD_LIMIT = 25
 
